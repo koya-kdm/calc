@@ -60,7 +60,7 @@ svg{display:block}
 </section>
 
 <style>
-.keys{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;background:#000;padding:6px 8px calc(env(safe-area-inset-bottom) + 6px)}
+.keys{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;background:#000;padding:6px 8px max(8px,calc(env(safe-area-inset-bottom) - 14px))}
 .eb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr) minmax(0,1.9fr);gap:6px;padding:8px 8px 0}
 .eb button{height:40px;border-radius:10px;background:#1c1c1e;color:var(--sky);display:grid;place-items:center;font-size:17px;font-weight:500;touch-action:manipulation;user-select:none;-webkit-user-select:none}
 .eb button:active{filter:brightness(1.6)}
